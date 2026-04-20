@@ -65,8 +65,8 @@ app.post("/paypal/create-order", async (req, res) => {
       },
     ],
     application_context: {
-      return_url: "http://localhost:5173/success",
-      cancel_url: "http://localhost:5173/marketplace",
+return_url: process.env.FRONTEND_URL + "/success",
+cancel_url: process.env.FRONTEND_URL + "/marketplace",
     },
   });
 
